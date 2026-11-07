@@ -55,14 +55,15 @@ user's attempts during the current session.
         -   **Note**: The video file 50 MB or less. Lower the recording 
             resolution if necessary.
     3.  **System Documentation:**
-        -   UML class diagram(s) detailing the app\'s object-oriented
+        -   A UML class diagram detailing the app\'s object-oriented
             design. Include notes on each class\'s main
-            responsibilities.
+            responsibilities.      
         -   Include the app's main screens and major composable functions 
             in the UML diagrams, showing how they are related. 
-        -   Use appropriate classes to manage game state, gameplay logic
+        -   Use appropriate classes to manage game state, gameplay logic,
             and attempt history. These responsibilities should be separated
-            from the user interface.  
+            from the user interface.
+        - Use a vector graphics editing tool; hand-drawn UMLs will not be accepted.
 
 3.  Demonstration Actions:
 
