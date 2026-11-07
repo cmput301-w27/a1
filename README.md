@@ -140,6 +140,9 @@ user's attempts during the current session.
     -   cannot view files without specialized tools
     -   lossy compression used in image file(s) for UML (e.g., JPEG)
     -   video not recorded using the Android Emulator screen recorder
+        - The video should **ONLY** show the Android emulator. Your screen should not be visible.
+          Recording with a 3rd party application or your phone will result in marks
+          being deducted
     -   video file exceeding 50 MB
     -   inadequate or improper citations
     -   using RAR archive format
