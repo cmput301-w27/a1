@@ -52,18 +52,18 @@ user's attempts during the current session.
             core functionalities without audio. It should illustrate how
             to start a game, repeat the tile sequence, and view the
             attempt summary.
-        -   **Note**: The video file 50 MB or less. Lower the recording 
+        -   **Note**: The video file must be 50 MB or less. Lower the recording 
             resolution if necessary.
     3.  **System Documentation:**
         -   A UML class diagram detailing the app\'s object-oriented
             design. Include notes on each class\'s main
             responsibilities.      
-        -   Include the app's main screens and major composable functions 
+        -   Name the app's main screens and major composable functions 
             in the UML diagrams, showing how they are related. 
         -   Use appropriate classes to manage game state, gameplay logic,
             and attempt history. These responsibilities should be separated
             from the user interface.
-        - Use a vector graphics editing tool; hand-drawn UMLs will not be accepted.
+        -   Use a vector graphics editing tool; hand-drawn UMLs will not be accepted.
 
 3.  Demonstration Actions:
 
@@ -135,7 +135,7 @@ user's attempts during the current session.
 
     -   **files not in properly named subdirectories**
     -   missing compiled binary APK file for the app
-    -   game logic and UI functionality implemented inside composable functions
+    -   failure to separate game logic and game state from the user interface
     -   cannot run the app after install
     -   cannot distinguish CCID from the app name
     -   cannot view files without specialized tools
@@ -167,10 +167,10 @@ user's attempts during the current session.
 
 7.  Evaluation Criteria:
 
-    **AI Use:** Students must follow the course syllabus regarding the citation and acknowledgement of AI-generated content. All AI transcripts should be recorded and stored (as JSON/markdown). 
-    Students are responsible for all AI-assisted work they submit and must review, understand, and revise AI-generated output to ensure it is correct, concise, and human readable. Students must 
-    be able to explain their submitted work and provide evidence of their individual contributions and understanding when requested. Excessively verbose, unreviewed, or unexplained AI-generated 
-    content is not acceptable.
+    **AI Use:** Students must follow the course syllabus regarding the citation and acknowledgement of AI-generated content. All AI transcripts related to the assignment must be recorded and stored 
+    (as JSON/markdown). Students are responsible for all AI-assisted work they submit and must review, understand, and revise AI-generated output to ensure it is correct, concise, and human-readable. 
+    Students must be able to explain their submitted work and provide evidence of their individual contributions and understanding when requested. Excessively verbose, unreviewed, or unexplained 
+    AI-generated content is not acceptable.
 
     The submission will be assessed according to the following
     categories:
