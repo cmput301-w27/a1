@@ -147,6 +147,7 @@ user's attempts during the current session.
     -   video file exceeding 50 MB
     -   inadequate or improper citations
     -   using RAR archive format
+    -   Use of AI without direct link to conversation
 
     These are brown M&M rules.
 
@@ -165,6 +166,11 @@ user's attempts during the current session.
     -   We have included a bash script called `check_filename_a1.sh` that you can use to check the name of your zip file. Put the bash script in the same directory as the zip file, and then run it.
 
 7.  Evaluation Criteria:
+
+    **AI Use:** Students must follow the course syllabus regarding the citation and acknowledgement of AI-generated content. All AI transcripts should be recorded and stored (as JSON/markdown). 
+    Students are responsible for all AI-assisted work they submit and must review, understand, and revise AI-generated output to ensure it is correct, concise, and human readable. Students must 
+    be able to explain their submitted work and provide evidence of their individual contributions and understanding when requested. Excessively verbose, unreviewed, or unexplained AI-generated 
+    content is not acceptable.
 
     The submission will be assessed according to the following
     categories:
