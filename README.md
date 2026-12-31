@@ -147,7 +147,7 @@ user's attempts during the current session.
     -   video file exceeding 50 MB
     -   inadequate or improper citations
     -   using RAR archive format
-    -   Use of AI without direct link to conversation
+    -   inadequate acknowledgement of AI use or failure to provide AI transcripts when requested
 
     These are brown M&M rules.
 
